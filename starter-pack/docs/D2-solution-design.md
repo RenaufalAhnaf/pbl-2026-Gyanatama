@@ -30,8 +30,8 @@
 
 | Metrik | Baseline (Sekarang) | Target | Cara Mengukur |
 |---|---|---|---|
-| [mis. waktu pencatatan] | [angka] | [angka] | [cara ukur] |
-| [mis. keakuratan data] | [angka] | [angka] | [cara ukur] |
+| [Durasi pelayanan transaksi per pelanggan] | [60 detik] | [30 detik] | [Stopwatch sampel 10 transaksi] |
+| [Durasi rekapitulasi harian pemilik] | [10 menit] | [5 menit] | [Wawancara & uji coba langsung] |
 
 ## 4. Desain Solusi
 
