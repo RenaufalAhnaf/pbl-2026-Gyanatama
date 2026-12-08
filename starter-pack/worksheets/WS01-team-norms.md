@@ -23,11 +23,11 @@
 | Discover | 1 | [Renaufal azizul ahnaf] | Koordinasi pembentukan tim, norma, peluncuran |
 | Frame | 2 | [Renaufal azizul ahnaf] | Koordinasi observasi & wawancara lapangan |
 | Define | 3–4 | [Purnommo Hardianto] | Koordinasi kebutuhan & metrik sukses |
-| Design | 5–7 | Muhammad wizdan Akbar Firdaus[] | Koordinasi desain solusi & sesi critik |
+| Design | 5–7 | [Muhammad Rifqi Azis] | Koordinasi desain solusi & sesi critik |
 | Build | 9–12 | [ Muhammad Rifqi Azis] | Koordinasi pengkodean prototipe |
 | Test | 11–12 | [ Labib Fawwaz] | Koordinasi pengujian & validasi |
 | Communicate | 14–15 | [Muhammad wizdan Akbar Firdaus ] | Koordinasi penyusunan presentasi publik |
-| Reflect | 13–16 | [ Muhammad Rifqi Azis] | Koordinasi refleksi, portfolio & passport |
+| Reflect | 13–16 | [ Muhammad wizdan Akbar Firdaus] | Koordinasi refleksi, portfolio & passport |
 
 *Catatan: jadwal ini dapat disesuaikan sepanjang semester, dicatat di E5 (Meeting Log). Tim 3 orang: dua fase terakhir dikelola bersama.*
 
