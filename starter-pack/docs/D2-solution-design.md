@@ -37,7 +37,7 @@
 
 ### 4.1 Konsep Solusi (ringkasan)
 
-_[Satu paragraf bagaimana prototipe menjawab masalah dari D1]_
+_[Satu paragraf bagaimana prototispe menjawab masalah dari D1]_
 
 ### 4.2 Peta Komponen (IPO)
 
