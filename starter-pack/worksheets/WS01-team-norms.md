@@ -25,7 +25,7 @@
 | Define | 3–4 | [Purnommo Hardianto] | Koordinasi kebutuhan & metrik sukses |
 | Design | 5–7 | [Muhammad Rifqi Azis] | Koordinasi desain solusi & sesi critik |
 | Build | 9–12 | [ Muhammad Rifqi Azis] | Koordinasi pengkodean prototipe |
-| Test | 11–12 | [ Labib Fawwaz] | Koordinasi pengujian & validasi |
+| Test | 11–12 | [ Labib Fawwaz] |Koordinasi pengujian & validasi |
 | Communicate | 14–15 | [Muhammad wizdan Akbar Firdaus ] | Koordinasi penyusunan presentasi publik |
 | Reflect | 13–16 | [ Muhammad wizdan Akbar Firdaus] | Koordinasi refleksi, portfolio & passport |
 
