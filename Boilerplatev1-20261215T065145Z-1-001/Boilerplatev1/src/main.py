@@ -31,6 +31,7 @@ import ui
 # Contoh di bawah hanya penanda tempat. Ganti sesuai desain kalian.
 
 ds.siapkan_tabel("data_utama", ["id", "nama", "kategori", "jumlah"])
+
 # ds.siapkan_tabel("tabel_kedua", ["id", "...", "..."])     # tambah bila perlu
 
 
