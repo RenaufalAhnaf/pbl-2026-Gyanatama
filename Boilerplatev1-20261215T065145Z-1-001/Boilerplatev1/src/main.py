@@ -30,32 +30,7 @@ import ui
 # Satu baris per tabel. Kolom pertama WAJIB "id".
 # Contoh di bawah hanya penanda tempat. Ganti sesuai desain kalian.
 
-ds.siapkan_tabel("pelanggan", ["id", "nama_pelanggan", "no_hp", "alamat"])
-ds.siapkan_tabel("layanan", ["id", "nama_layanan", "harga_per_kg", "estimasi_waktu"])
-ds.siapkan_tabel("transaksi", ["id", "id_pelanggan", "id_layanan", "berat_kg", "total_harga"])
-
-def isi_data_contoh():
-    """Isi 3 layanan contoh hanya bila tabel layanan masih kosong."""
-    if not ds.semua("layanan"):
-        ds.tambah("layanan", {"nama_layanan": "Cuci Kering", "harga_per_kg": "5000", "estimasi_waktu": "48"})
-        ds.tambah("layanan", {"nama_layanan": "Cuci Setrika", "harga_per_kg": "7000", "estimasi_waktu": "72"})
-        ds.tambah("layanan", {"nama_layanan": "Express", "harga_per_kg": "12000", "estimasi_waktu": "6"})
-
-
-def daftar_transaksi_lengkap(data_transaksi):
-    """Tambahkan kolom nama pelanggan, nama layanan, dan total rupiah ke data
-    transaksi (gabung tiga tabel lewat kamus)."""
-    nama_pel = {p["id"]: p["nama_pelanggan"] for p in ds.semua("pelanggan")}
-    nama_lay = {l["id"]: l["nama_layanan"] for l in ds.semua("layanan")}
-    hasil = []
-    for t in data_transaksi:
-        baris = dict(t)
-        baris["pelanggan"] = nama_pel.get(t["id_pelanggan"], "(dihapus)")
-        baris["layanan"] = nama_lay.get(t["id_layanan"], "(dihapus)")
-        baris["total"] = ui.rupiah(t["total_harga"])
-        hasil.append(baris)
-    return hasil
-#ds
+ds.siapkan_tabel("data_utama", ["id", "nama", "kategori", "jumlah"])
 # ds.siapkan_tabel("tabel_kedua", ["id", "...", "..."])     # tambah bila perlu
 
 
