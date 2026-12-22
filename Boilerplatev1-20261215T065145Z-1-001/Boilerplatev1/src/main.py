@@ -178,13 +178,31 @@ def rekap_transaksi():
 # 3. SUSUN MENU                                             <- TODO TIM
 # ===========================================================================
 
-def susun_menu():
+#def susun_menu():
     # Lihat/Tambah/Cari/Ubah/Hapus siap pakai untuk satu tabel.
     # kolom_angka = kolom yang isinya bilangan bulat (otomatis divalidasi).
+    #menu = {}
+    #menu["Fitur 1 (ganti nama menu)"] = fitur_1
+    #menu.update(ui.buat_menu_crud("data_utama", kolom_angka=["jumlah"]))
+    #return menu
+def susun_menu():
     menu = {}
-    menu["Fitur 1 (ganti nama menu)"] = fitur_1
-    menu.update(ui.buat_menu_crud("data_utama", kolom_angka=["jumlah"]))
+    menu["Transaksi baru"] = transaksi_baru
+    menu["Riwayat transaksi"] = lihat_transaksi
+    menu["Rekap transaksi"] = rekap_transaksi
+    # CRUD siap pakai untuk data master (kolom angka divalidasi)
+    menu.update(ui.buat_menu_crud("pelanggan"))
+    menu.update(ui.buat_menu_crud("layanan", kolom_angka=["harga_per_kg", "estimasi_waktu"]))
     return menu
+
+
+def main():
+    isi_data_contoh()
+    ui.jalankan_menu("LAUNDRY KITA - ADMIN", susun_menu())
+
+
+if __name__ == "__main__":
+    main()
 
 
 # ===========================================================================
