@@ -196,21 +196,12 @@ def susun_menu():
     return menu
 
 
-def main():
-    isi_data_contoh()
-    ui.jalankan_menu("LAUNDRY KITA - ADMIN", susun_menu())
-
-
-if __name__ == "__main__":
-    main()
-
-
 # ===========================================================================
 # PROGRAM UTAMA (tidak perlu diubah)
 # ===========================================================================
 
 def main():
-    ui.jalankan_menu("NAMA PROGRAM TIM", susun_menu())
+    ui.jalankan_menu("Gyanatama, Laundry Mamikha", susun_menu())
 
 
 if __name__ == "__main__":
